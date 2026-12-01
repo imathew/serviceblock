@@ -1,5 +1,5 @@
 # Title: ServiceBlock
-# Generated: 2026-11-30T00:57:09Z
+# Generated: 2026-12-01T08:46:19Z
 # Source: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
 # Syntax: Domains (wildcards)
 #
@@ -511,7 +511,7 @@
 *.skypeassets.net
 *.skypedata.akadns.net
 *.slack-edge.com
-*.slack-files.com 
+*.slack-files.com
 *.slack-imgs.com
 *.slack.com
 *.slackb.com
