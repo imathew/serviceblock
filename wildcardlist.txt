@@ -1,5 +1,5 @@
 # Title: ServiceBlock
-# Generated: 2026-12-02T15:21:07Z
+# Generated: 2026-12-03T20:00:52Z
 # Source: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
 # Syntax: Domains (wildcards)
 #
