@@ -22,6 +22,9 @@ from pathlib import Path
 
 URL = "https://adguardteam.github.io/HostlistsRegistry/assets/services.json"
 ID_RE = re.compile(r"^[a-z0-9_]+$")
+WILDCARD_DOMAIN_RE = re.compile(
+    r"^(\*\.)?[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*$"
+)
 
 
 def fetch_data():
@@ -130,19 +133,27 @@ def generate_blocklist(svc_data):
     ]
     Path("blocklist.txt").write_text("\n".join(output_abp))
 
-    # 2. Wildcard Format (wildcardlist.txt)
+    # 2. Wildcard Format (wildcardlist.txt — Blocky-compatible *.domain entries only)
     def to_wildcard(rule):
-        # Remove trailing ^
-        rule = rule.rstrip('^')
+        # Strip AdGuard options/modifiers (e.g. ^$denyallow=...) and trailing ^
+        rule = rule.split("$", 1)[0].split("^", 1)[0].strip().lower()
+        if not rule or rule.startswith("@@"):
+            return None
         # Replace || with *.
-        if rule.startswith('||'):
-            rule = '*.' + rule[2:]
+        if rule.startswith("||"):
+            rule = "*." + rule[2:]
         # Remove leading |
-        elif rule.startswith('|'):
+        elif rule.startswith("|"):
             rule = rule[1:]
+        # Blocky only accepts optional leading '*.' with valid DNS labels and no extra '*'
+        if not WILDCARD_DOMAIN_RE.match(rule):
+            return None
         return rule
 
-    wildcard_rules = sorted({to_wildcard(r) for r in rules})
+    wildcard_rules = sorted({w for r in rules if (w := to_wildcard(r))})
+    skipped_wildcard = rule_count - len(wildcard_rules)
+    if skipped_wildcard:
+        print(f"Skipped {skipped_wildcard} non-wildcard/unsupported rule(s) in wildcardlist.txt")
 
     output_wildcard = [
         "# Title: ServiceBlock",
@@ -150,7 +161,7 @@ def generate_blocklist(svc_data):
         f"# Source: {URL}",
         "# Syntax: Domains (wildcards)",
         "#",
-        f"# Blocking: {blocking_names} ({rule_count} rules)",
+        f"# Blocking: {blocking_names} ({len(wildcard_rules)} rules)",
         "#",
         f"# Not blocking: {not_blocking_names}",
         "#",
@@ -159,7 +170,7 @@ def generate_blocklist(svc_data):
     ]
     Path("wildcardlist.txt").write_text("\n".join(output_wildcard))
 
-    print(f"Generated {rule_count} rules for {len(found)} services")
+    print(f"Generated {rule_count} ABP / {len(wildcard_rules)} wildcard rules for {len(found)} services")
 
 
 if __name__ == "__main__":

@@ -1,9 +1,9 @@
 # Title: ServiceBlock
-# Generated: 2026-12-18T22:31:36Z
+# Generated: 2026-12-18T22:35:55Z
 # Source: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
 # Syntax: Domains (wildcards)
 #
-# Blocking: 4chan, 500px, 9GAG, AliExpress, Amino, Betano, Betfair, Betway, Bigo Live, Bilibili, Blaze, Bluesky, Clubhouse, CoolApk, Dailymotion, DeepSeek, Discord, Dola, Douban, FDJ United, Flickr, Grindr, Grok, Imgur, Instagram, iQIYI, KakaoTalk, Kik, KOOK, Lazada, LINE, LinkedIn, Mail.ru, Manus, Mastodon, MAX, Mercado Libre, Odysee, OK.ru, Olvid, OnlyFans, Pinterest, Plenty of Fish, Privacy, Proton, QQ, QuestionAI, Qwen, Reddit, Shein, Shell Shockers, Shopee, Signal, Skype, Slack, Snapchat, Telegram (Web), Temu, TikTok, Tinder, Tumblr, Twitch, X (formerly Twitter), Viber, VK.com, WeChat, Weibo, WhatsApp, Wizz, Xiaohongshu, YouTube, YY, Zhihu (1071 rules)
+# Blocking: 4chan, 500px, 9GAG, AliExpress, Amino, Betano, Betfair, Betway, Bigo Live, Bilibili, Blaze, Bluesky, Clubhouse, CoolApk, Dailymotion, DeepSeek, Discord, Dola, Douban, FDJ United, Flickr, Grindr, Grok, Imgur, Instagram, iQIYI, KakaoTalk, Kik, KOOK, Lazada, LINE, LinkedIn, Mail.ru, Manus, Mastodon, MAX, Mercado Libre, Odysee, OK.ru, Olvid, OnlyFans, Pinterest, Plenty of Fish, Privacy, Proton, QQ, QuestionAI, Qwen, Reddit, Shein, Shell Shockers, Shopee, Signal, Skype, Slack, Snapchat, Telegram (Web), Temu, TikTok, Tinder, Tumblr, Twitch, X (formerly Twitter), Viber, VK.com, WeChat, Weibo, WhatsApp, Wizz, Xiaohongshu, YouTube, YY, Zhihu (1061 rules)
 #
 # Not blocking: Activision Blizzard, Amazon, Amazon Streaming, Apple Streaming, Battle.net, Blizzard Entertainment, Box, Canais Globo, ChatGPT, Claro, Claude, Cloudflare, Copilot, Crunchyroll, Deezer, DirecTV Go, Discovery+, Disney+, Dropbox, eBay, Electronic Arts, Epic Games, ESPN, Facebook, FIFA, Globoplay, GOG, Google Gemini, Google Play Store, HBO Max, Hulu, iCloud Private Relay, iHeartRadio, IO Interactive, League of Legends, Lionsgate+, Looke, Meta AI, Microsoft Teams, Minecraft, Nebula, Netflix, Nintendo, Nvidia, Origin, Paramount Plus, Peacock TV, Perplexity, PlayStation, Plex, Pluto TV, Rakuten Viki, Riot Games, Roblox, Rockstar Games, Samsung TV Plus, SoundCloud, Spotify, Spotify Video, Steam, Tidal, Ubisoft, Valorant, Vimeo, Vivo Play, Voot, Wargaming, Warner Bros. Games, Xbox Live
 #
@@ -44,7 +44,6 @@
 *.ard.social
 *.assets-cologne.b-cdn.net
 *.assets-ravenation.b-cdn.net
-*.assets-theblower-au.*.cdn.digitaloceanspaces.com
 *.assets.land
 *.aus.social
 *.aussocialstatic.b-cdn.net
@@ -142,12 +141,10 @@
 *.byteimg.com
 *.byteoversea.com
 *.bytescm.com
-*.caneandable-social.*.cloud.ovh.net
 *.caneandable.social
 *.carfree.city
 *.carstagram.com
 *.cawfee.club
-*.cdn-theblower-au.*.cdn.digitaloceanspaces.com
 *.cdn.as215080.de
 *.cdninstagram.com
 *.chaos.social
@@ -254,7 +251,6 @@
 *.flickrprints.com
 *.flickrpro.com
 *.fosstodon.org
-*.freeatlantis-com.*.cloud.ovh.net
 *.freeatlantis.com
 *.freesoftwareextremist.com
 *.friendica.eskimo.com
@@ -493,7 +489,6 @@
 *.mercadolibre.com.uy
 *.mercadolibre.com.ve
 *.mercadolivre.com.br
-*.merveilles.fra*.cdn.digitaloceanspaces.com
 *.merveilles.town
 *.metalhead.club
 *.mincdn.com
@@ -543,7 +538,6 @@
 *.onlyfans.com
 *.ottocasino.com
 *.overeasy.club
-*.p16-tiktok-*.ibyteimg.com
 *.p16-tiktokcdn-com.akamaized.net
 *.pawoo.net
 *.periscope.tv
@@ -621,7 +615,7 @@
 *.qiyipic.com
 *.qoto.org
 *.qq-video.cdn-go.cn
-*.qq.com^$denyallow=wx.qq.com|weixin.qq.com
+*.qq.com
 *.questionai.ai
 *.questionai.com
 *.quiz.directory
@@ -708,7 +702,6 @@
 *.snapkit.co
 *.snssdk.com
 *.socel.net
-*.social-coop-media.*.cdn.digitaloceanspaces.com
 *.social.adamasnemesis.com
 *.social.anoxinon.de
 *.social.cologne
@@ -730,7 +723,6 @@
 *.st.mycdn.me
 *.staticflickr.com
 *.storspelare.se
-*.stranger-social-bucket.*.linodeobjects.com
 *.stranger.social
 *.sueden.social
 *.t.co
@@ -760,7 +752,6 @@
 *.tiktokcdn-us.com
 *.tiktokcdn.com
 *.tiktokrow-cdn.com
-*.tiktokv.*.edgesuite.net
 *.tiktokv.com
 *.tiktokv.eu
 *.tinder.com
@@ -888,7 +879,6 @@
 *.xiaohongshu.com
 *.xiaohongshu.com.my
 *.xiaohongshu.net
-*.xoxo-media.*.cdn.digitaloceanspaces.com
 *.xoxo.zone
 *.yo9.com
 *.yolk.best
