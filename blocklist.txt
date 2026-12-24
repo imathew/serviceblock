@@ -1,11 +1,11 @@
 [Adblock Plus]
 ! Title: ServiceBlock
-! Generated: 2026-12-23T23:35:54Z
+! Generated: 2026-12-24T23:17:56Z
 ! Source: https://adguardteam.github.io/HostlistsRegistry/assets/services.json
 !
 ! Blocking: 4chan, 500px, 9GAG, AliExpress, Amino, Betano, Betfair, Betway, Bigo Live, Bilibili, Blaze, Bluesky, Clubhouse, CoolApk, Dailymotion, DeepSeek, Discord, Dola, Douban, FDJ United, Flickr, Grindr, Grok, Imgur, Instagram, iQIYI, KakaoTalk, Kik, KOOK, Lazada, LINE, LinkedIn, Mail.ru, Manus, Mastodon, MAX, Mercado Libre, Odysee, OK.ru, Olvid, OnlyFans, Pinterest, Plenty of Fish, Privacy, Proton, QQ, QuestionAI, Qwen, Reddit, Shein, Shell Shockers, Shopee, Signal, Skype, Slack, Snapchat, Telegram (Web), Temu, TikTok, Tinder, Tumblr, Twitch, X (formerly Twitter), Viber, VK.com, WeChat, Weibo, WhatsApp, Wizz, Xiaohongshu, YouTube, YY, Zhihu (1071 rules)
 !
-! Not blocking: Activision Blizzard, Amazon, Amazon Streaming, Apple Streaming, Battle.net, Blizzard Entertainment, Box, Canais Globo, ChatGPT, Claro, Claude, Cloudflare, Copilot, Crunchyroll, Deezer, DirecTV Go, Discovery+, Disney+, Dropbox, Dzen, eBay, Electronic Arts, Epic Games, ESPN, Facebook, FIFA, Globoplay, GOG, Google Gemini, Google Play Store, HBO Max, Hulu, iCloud Private Relay, iHeartRadio, IO Interactive, Kinopoisk, League of Legends, Lionsgate+, Looke, Meta AI, Microsoft Teams, Minecraft, Nebula, Netflix, Nintendo, Nvidia, Okko, Origin, Paramount Plus, Peacock TV, Perplexity, PlayStation, Plex, Pluto TV, Rakuten Viki, Riot Games, Roblox, Rockstar Games, Rutube, Samsung TV Plus, SoundCloud, Spotify, Spotify Video, Steam, Tidal, Ubisoft, Valorant, Vimeo, Vivo Play, VK Video, Voot, Wargaming, Warner Bros. Games, Xbox Live
+! Not blocking: Activision Blizzard, Amazon, Amazon Streaming, Apple Streaming, Battle.net, Blizzard Entertainment, Box, Canais Globo, ChatGPT, Claro, Claude, Cloudflare, Copilot, Crunchyroll, Deezer, DirecTV Go, Discovery+, Disney+, Dropbox, Dzen, eBay, Electronic Arts, Epic Games, ESPN, Facebook, FIFA, Globoplay, GOG, Google Gemini, Google Play Store, HBO Max, Honey, Hulu, iCloud Private Relay, iHeartRadio, IO Interactive, Kinopoisk, League of Legends, Lionsgate+, Looke, Meta AI, Microsoft Teams, Minecraft, Nebula, Netflix, Nintendo, Nvidia, Okko, Origin, Paramount Plus, Peacock TV, Perplexity, PlayStation, Plex, Pluto TV, Rakuten Viki, Riot Games, Roblox, Rockstar Games, Rutube, Samsung TV Plus, SoundCloud, Spotify, Spotify Video, Steam, Tidal, Ubisoft, Valorant, Vimeo, Vivo Play, VK Video, Voot, Wargaming, Warner Bros. Games, Xbox Live
 !
 |hammerandchisel.ssl.zendesk.com^
 |upos-hz-mirrorakam.akamaized.net^
